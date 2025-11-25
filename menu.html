@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanzaApp - Panel Principal</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Logo Principal -->
+        <header class="header">
+            <h1 class="app-logo">FINORA</h1>
+            <div class="menu-dropdown">
+                <button class="menu-icon">&#9776;</button>
+                <ul class="menu-list">
+                    <li><a href="#" id="logoutButton">Cerrar sesión</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Bienvenida -->
+        <h2 class="welcome-title">Bienvenido, <span id="userName">usuario</span></h2>
+
+        <!-- Sección de Tarjetas -->
+        <div class="grid-container">
+            <div class="card" onclick="redirectTo('balance.html')">
+                <div class="card-image" style="background-image: url('finanzas.png');"></div>
+                <div class="card-content">
+                    <p>FINANZAS</p>
+                </div>
+            </div>
+
+            <div class="card" onclick="redirectTo('finanzas.html')">
+                <div class="card-image" style="background-image: url('inversion.png');"></div>
+                <div class="card-content">
+                    <p>INVERSION</p>
+                </div>
+            </div>
+
+            <div class="card" onclick="redirectTo('prestamos.html')">
+                <div class="card-image" style="background-image: url('mano.png');"></div>
+                <div class="card-content">
+                    <p>PRESTAMOS</p>
+                </div>
+            </div>
+
+            <div class="card" onclick="redirectTo('valores.html')">
+                <div class="card-image" style="background-image: url('analitica.png');"></div>
+                <div class="card-content">
+                    <p>COMPRA DE VALORES</p>
+                </div>
+            </div>
+
+            <div class="card" onclick="redirectTo('dolar.html')">
+                <div class="card-image" style="background-image: url('presupuesto.png');"></div>
+                <div class="card-content">
+                    <p>DOLAR</p>
+                </div>
+            </div>
+
+            <div class="card" onclick="redirectTo('noticias.html')">
+                <div class="card-image" style="background-image: url('economico.png');"></div>
+                <div class="card-content">
+                    <p>NOTICIAS</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pie de página -->
+        <footer class="footer">
+            <p>INICIA CON LO QUE TU QUIERAS, EL LIMITE SON TUS INVERSIONES</p>
+        </footer>
+    </div>
+
+    <!-- Script -->
+    <script>
+        const menuIcon = document.querySelector('.menu-icon');
+        const menuList = document.querySelector('.menu-list');
+
+        // Configuración de Firebase
+        const firebaseConfig = {
+            apiKey: "AIzaSyAfjA0SKSTGCxWqbVhDowbgF6rVFhx63EQ",
+            authDomain: "simulador-cc9f8.firebaseapp.com",
+            projectId: "simulador-cc9f8",
+            storageBucket: "simulador-cc9f8.appspot.com",
+            messagingSenderId: "212611725446",
+            appId: "1:212611725446:web:1824464e2b9a98da5e7907",
+            measurementId: "G-PRVNXKP3BC"
+        };
+
+        // Inicializar Firebase
+        const app = firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+
+        // Verificar si hay un correo guardado en localStorage
+        const userEmail = localStorage.getItem("correo");
+        if (!userEmail) {
+            alert("No has iniciado sesión.");
+            window.location.href = "index.html"; // Redirige al inicio si no hay sesión
+        }
+
+        // Obtener el nombre del usuario desde Firestore
+        db.collection("usuarios").where("correo", "==", userEmail).get()
+            .then((querySnapshot) => {
+                if (!querySnapshot.empty) {
+                    // Si encuentra un usuario, actualizar el nombre en la página
+                    querySnapshot.forEach((doc) => {
+                        const userData = doc.data();
+                        document.getElementById("userName").textContent = userData.nombre || "Usuario";
+                    });
+                } else {
+                    console.error("No se encontró un usuario con ese correo.");
+                    document.getElementById("userName").textContent = "Usuario no encontrado";
+                }
+            })
+            .catch((error) => {
+                console.error("Error al obtener el usuario: ", error);
+                document.getElementById("userName").textContent = "Error al cargar el usuario";
+            });
+
+        // Función para cerrar sesión
+        document.getElementById("logoutButton").addEventListener("click", () => {
+            // Eliminar datos de sesión
+            localStorage.removeItem("correo");
+            window.location.href = "index.html"; // Redirigir al inicio
+        });
+
+        // Función para redirigir según la tarjeta seleccionada
+        function redirectTo(page) {
+            window.location.href = page;
+        }
+
+        menuIcon.addEventListener('click', () => {
+            menuList.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>

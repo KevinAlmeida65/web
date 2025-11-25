@@ -1,0 +1,1513 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  min-height: 80vh; /* Ocupa el 80% de la pantalla verticalmente */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Logo Principal */
+.app-logo {
+  font-family: 'Suez One', serif;
+  color: #000000;
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+/* Icono Central */
+.icon img {
+  width: 100px;
+  height: 100px;
+  margin: 2rem 0;
+}
+
+/* Título de Bienvenida */
+.welcome-title {
+  color: #4277ff;
+  font-size: 18px;
+  font-weight: 900;
+  margin-bottom: 0.5rem;
+}
+
+/* Descripción */
+.description {
+  color: #8b9d1a;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Indicadores Circulares */
+.pips {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 1.5rem;
+}
+
+.circle {
+  width: 8px;
+  height: 8px;
+  background-color: #ddd;
+  border-radius: 50%;
+}
+
+.circle.active {
+  background-color: #4277ff;
+}
+
+/* Botones */
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.button {
+  flex: 1;
+  padding: 0.75rem;
+  border-radius: 5px;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  font-family: 'Inter', sans-serif;
+  border: none;
+  color: #ffffff;
+}
+
+/* Estilo Botón Register */
+.register-button {
+  background-color: #4277ff;
+}
+
+/* Estilo Botón Login */
+.login-button {
+  background-color: #8b9d1a;
+}
+
+/* Media Query para pantallas pequeñas */
+@media (max-width: 480px) {
+  .container {
+      max-width: 100%;
+      padding: 1.5rem;
+      min-height: 90vh; /* Ocupa el 90% de la pantalla en móviles */
+  }
+  
+  .icon img {
+      width: 60px;
+      height: 60px;
+  }
+  
+  .welcome-title {
+      font-size: 16px;
+  }
+  
+  .description {
+      font-size: 10px;
+  }
+  
+  .buttons .button {
+      padding: 0.6rem;
+      font-size: 12px;
+  }
+}
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Logo Principal */
+.app-logo {
+  font-family: 'Suez One', serif;
+  color: #000000;
+  font-size: 24px;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+/* Icono Central */
+.icon img {
+  width: 100px;
+  height: 100px;
+  margin: 1rem 0;
+}
+
+/* Título de Registro */
+.form-title {
+  color: #1537c7;
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+/* Formulario de Registro */
+.register-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Etiquetas */
+.register-form label {
+  font-size: 11px;
+  color: #4e5627;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Campos de Entrada */
+.register-form input {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #139cf3;
+  background-color: #139cf3;
+  color: #ffffff;
+}
+
+/* Placeholder Style */
+.register-form input::placeholder {
+  color: #ffffff;
+  opacity: 0.8;
+}
+
+/* Botón de Registro */
+.submit-button {
+  padding: 0.8rem;
+  font-size: 13px;
+  font-weight: 400;
+  color: #ececec;
+  background-color: #139cf3;
+  border: none;
+  border-radius: 6px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* Media Query para Pantallas Pequeñas */
+@media (max-width: 480px) {
+  .container {
+      padding: 1rem;
+  }
+
+  .icon img {
+      width: 50px;
+      height: 50px;
+  }
+
+  .form-title {
+      font-size: 18px;
+  }
+
+  .register-form input,
+  .submit-button {
+      font-size: 12px;
+      padding: 0.6rem;
+  }
+}
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Logo Principal */
+.app-logo {
+  font-family: 'Suez One', serif;
+  color: #000000;
+  font-size: 24px;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+/* Icono Central */
+.icon img {
+  width: 80px;
+  height: 80px;
+  margin: 1.5rem 0;
+  border-radius: 50%;
+  border: 2px solid #139cf3;
+}
+
+/* Título de Inicio de Sesión */
+.form-title {
+  color: #8ba11b;
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+/* Formulario de Inicio de Sesión */
+.login-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Etiquetas */
+.login-form label {
+  font-size: 11px;
+  color: #4e5627;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Campos de Entrada */
+.login-form input {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 13px;
+  border-radius: 6px;
+  border: none;
+  background-color: #139cf3;
+  color: #ffffff;
+}
+
+/* Placeholder Style */
+.login-form input::placeholder {
+  color: #ffffff;
+  opacity: 0.8;
+}
+
+/* Botón de Inicio */
+.submit-button {
+  padding: 0.8rem;
+  font-size: 13px;
+  font-weight: 400;
+  color: #ffffff;
+  background-color: #8ba11b;
+  border: none;
+  border-radius: 6px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* Texto de Registro */
+.register-text {
+  margin-top: 1rem;
+  font-size: 10px;
+  color: #139cf3;
+}
+
+.register-text a {
+  color: #139cf3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Media Query para Pantallas Pequeñas */
+@media (max-width: 480px) {
+  .container {
+      padding: 1rem;
+  }
+
+  .icon img {
+      width: 60px;
+      height: 60px;
+  }
+
+  .form-title {
+      font-size: 18px;
+  }
+
+  .login-form input,
+  .submit-button {
+      font-size: 12px;
+      padding: 0.6rem;
+  }
+}
+
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.app-logo {
+  font-family: 'Suez One', serif;
+  font-size: 20px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.menu-dropdown {
+  position: relative;
+}
+
+.menu-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu-list {
+  list-style: none;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background-color: #f7ff0e;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: none;
+  padding: 0.5rem 0;
+  width: 120px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-list.show {
+  display: block;
+}
+
+.menu-list li {
+  padding: 0.5rem 1rem;
+  text-align: left;
+}
+
+.menu-list li a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #000000;
+}
+
+.menu-list li a:hover {
+  color: #8ba11b;
+}
+
+/* Bienvenida */
+.welcome-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+/* Grid de Tarjetas */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Tarjetas */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  background-color: #f3f4f0;
+}
+
+.card-image {
+  height: 100px;
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(100%);
+}
+
+.card-content {
+  background-color: rgba(139, 161, 27, 1);
+  color: #ffffff;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  position: relative;
+}
+
+/* Pie de Página */
+.footer {
+  margin-top: 1rem;
+  font-size: 12px;
+  font-weight: bold;
+  color: #000000;
+  text-transform: uppercase;
+}
+
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.app-logo {
+  font-family: 'Suez One', serif;
+  font-size: 20px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.menu-dropdown {
+  position: relative;
+}
+
+.menu-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu-list {
+  list-style: none;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: none;
+  padding: 0.5rem 0;
+  width: 150px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-list.show {
+  display: block;
+}
+
+.menu-list li {
+  padding: 0.5rem 1rem;
+  text-align: left;
+}
+
+.menu-list li a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #000000;
+}
+
+.menu-list li a:hover {
+  color: #8ba11b;
+}
+
+/* Título */
+.page-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 1.5rem 0;
+}
+
+/* Chart and Resumen Container */
+.chart-resumen-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .chart-resumen-container {
+      flex-direction: row;
+      justify-content: space-between;
+  }
+}
+
+/* Chart */
+.chart-container {
+  width: 100%;
+}
+
+.chart-container canvas {
+  width: 100%;
+  max-height: 200px;
+}
+
+/* Resumen */
+.resumen-container {
+  padding: 1rem;
+  background-color: #f0f0f0;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: left;
+  width: 100%;
+  max-width: 200px;
+}
+
+/* Formulario */
+.inversion-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.inversion-form h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.inversion-form label {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.inversion-form input,
+.inversion-form select {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  outline: none;
+}
+
+.submit-button {
+  background-color: #8ba11b;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.app-logo {
+  font-family: 'Suez One', serif;
+  font-size: 20px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.menu-dropdown {
+  position: relative;
+}
+
+.menu-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu-list {
+  list-style: none;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: none;
+  padding: 0.5rem 0;
+  width: 150px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-list.show {
+  display: block;
+}
+
+.menu-list li {
+  padding: 0.5rem 1rem;
+  text-align: left;
+}
+
+.menu-list li a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #000000;
+}
+
+.menu-list li a:hover {
+  color: #8ba11b;
+}
+
+/* Título */
+.page-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 1.5rem 0;
+}
+
+/* Chart and Resumen Container */
+.chart-resumen-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .chart-resumen-container {
+      flex-direction: row;
+      justify-content: space-between;
+  }
+}
+
+/* Chart */
+.chart-container {
+  width: 100%;
+}
+
+.chart-container canvas {
+  width: 100%;
+  max-height: 200px;
+}
+
+/* Resumen */
+.resumen-container {
+  padding: 1rem;
+  background-color: #f0f0f0;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: left;
+  width: 100%;
+  max-width: 200px;
+}
+
+/* Formulario */
+.finanzas-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.finanzas-form h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.finanzas-form label {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.finanzas-form input,
+.finanzas-form select {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  outline: none;
+}
+
+.submit-button {
+  background-color: #8ba11b;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.app-logo {
+  font-family: 'Suez One', serif;
+  font-size: 20px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.menu-dropdown {
+  position: relative;
+}
+
+.menu-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu-list {
+  list-style: none;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: none;
+  padding: 0.5rem 0;
+  width: 150px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-list.show {
+  display: block;
+}
+
+.menu-list li {
+  padding: 0.5rem 1rem;
+  text-align: left;
+}
+
+.menu-list li a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #000000;
+}
+
+.menu-list li a:hover {
+  color: #8ba11b;
+}
+
+/* Título */
+.page-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 1.5rem 0;
+}
+
+/* Chart and Resumen Container */
+.chart-resumen-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .chart-resumen-container {
+      flex-direction: row;
+      justify-content: space-between;
+  }
+}
+
+/* Chart */
+.chart-container {
+  width: 100%;
+}
+
+.chart-container canvas {
+  width: 100%;
+  max-height: 200px;
+}
+
+/* Resumen */
+.resumen-container {
+  padding: 1rem;
+  background-color: #f0f0f0;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: left;
+  width: 100%;
+  max-width: 200px;
+}
+
+/* Formulario */
+.prestamos-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.prestamos-form h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.prestamos-form label {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.prestamos-form input,
+.prestamos-form select {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  outline: none;
+}
+
+.submit-button {
+  background-color: #8ba11b;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.app-logo {
+  font-family: 'Suez One', serif;
+  font-size: 20px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.menu-dropdown {
+  position: relative;
+}
+
+.menu-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu-list {
+  list-style: none;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: none;
+  padding: 0.5rem 0;
+  width: 150px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-list.show {
+  display: block;
+}
+
+.menu-list li {
+  padding: 0.5rem 1rem;
+  text-align: left;
+}
+
+.menu-list li a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #000000;
+}
+
+.menu-list li a:hover {
+  color: #8ba11b;
+}
+
+/* Título */
+.page-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 1.5rem 0;
+}
+
+/* Chart and Resumen Container */
+.chart-resumen-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .chart-resumen-container {
+      flex-direction: row;
+      justify-content: space-between;
+  }
+}
+
+/* Chart */
+.chart-container {
+  width: 100%;
+}
+
+.chart-container canvas {
+  width: 100%;
+  max-height: 200px;
+}
+
+/* Resumen */
+.resumen-container {
+  padding: 1rem;
+  background-color: #f0f0f0;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: left;
+  width: 100%;
+  max-width: 200px;
+}
+
+/* Formulario */
+.valores-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.valores-form h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.valores-form label {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.valores-form input,
+.valores-form select {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  outline: none;
+}
+
+.submit-button {
+  background-color: #8ba11b;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.app-logo {
+  font-family: 'Suez One', serif;
+  font-size: 20px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.menu-dropdown {
+  position: relative;
+}
+
+.menu-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.menu-list {
+  list-style: none;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: none;
+  padding: 0.5rem 0;
+  width: 150px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-list.show {
+  display: block;
+}
+
+.menu-list li {
+  padding: 0.5rem 1rem;
+  text-align: left;
+}
+
+.menu-list li a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #000000;
+}
+
+.menu-list li a:hover {
+  color: #8ba11b;
+}
+
+/* Sección del precio del dólar */
+.dollar-section {
+  margin: 1.5rem 0;
+}
+
+.dollar-icon {
+  width: 80px;
+  margin-bottom: 1rem;
+}
+
+.dollar-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #139cf3;
+}
+
+.dollar-price {
+  font-size: 18px;
+  color: #8ba11b;
+}
+
+/* Conversión */
+.conversion-section {
+  margin: 2rem 0;
+}
+
+label {
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.5rem;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  outline: none;
+  margin-bottom: 1rem;
+}
+
+input[readonly] {
+  background-color: #e9ecef;
+  color: #333;
+}
+
+
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+  padding: 1rem;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #ffffff;
+}
+
+.app-logo {
+  font-family: 'Suez One', serif;
+  font-size: 20px;
+  color: #000000;
+  font-weight: bold;
+}
+
+/* Sección de Noticias Principales */
+.main-news {
+  background-image: url('contabilidad.png'); /* Cambia esta imagen */
+  background-size: cover;
+  background-position: center;
+  padding: 5rem 1.5rem;
+  color: #ffffff;
+  text-align: left;
+  position: relative;
+}
+
+.main-news-content {
+  position: relative;
+  z-index: 1;
+}
+
+.main-news h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.main-news p {
+  font-size: 16px;
+  margin-top: 0.5rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Overlay */
+.main-news::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 0;
+}
+
+/* Sección de Banner de Noticias */
+.news-banner {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.news-item {
+  display: flex;
+  align-items: center;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  color: inherit;
+}
+
+.news-item:hover {
+  background-color: #f1f1f1;
+}
+
+.news-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.news-info {
+  padding: 0.8rem;
+  text-align: left;
+}
+
+.news-info h3 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 0.4rem;
+}
+
+.news-info p {
+  font-size: 14px;
+  color: #666;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanzaApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Logo Principal -->
+        <h1 class="app-logo">FINORA</h1>
+        
+        <!-- Icono Central -->
+        <div class="icon">
+            <img src="logo.png" alt="Icono de FinanzaApp">
+        </div>
+        
+        <!-- Bienvenida -->
+        <h2 class="welcome-title">Bienvenido a FINORA</h2>
+        
+        <!-- Descripción -->
+        <p class="description">APLICACION DONDE PUEDAS VER TUS FUTURAS FINANZAS</p>
+        
+        <!-- Indicadores circulares -->
+        <div class="pips">
+            <div class="circle"></div>
+            <div class="circle active"></div>
+            <div class="circle"></div>
+        </div>
+        
+        <!-- Botones de Acción -->
+        <div class="buttons">
+            <button class="button register-button" onclick="navigateTo('registro.html')">REGISTER</button>
+            <button class="button login-button" onclick="navigateTo('inicio.html')">INICIAR SESION</button>
+        </div>
+    </div>
+
+    <script>
+        // Función para redirigir a otra página
+        function navigateTo(page) {
+            window.location.href = page;
+        }
+    </script>
+</body>
+</html>

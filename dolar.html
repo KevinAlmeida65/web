@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanzaApp - Precio del Dólar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="app-logo">FINORA</h1>
+            <div class="menu-dropdown">
+                <button class="menu-icon">&#9776;</button>
+                <ul class="menu-list">
+                    <li><a href="#">Regresar al menú</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Título y Precio del Dólar -->
+        <div class="dollar-section">
+            <img src="dolar.png" alt="Ícono de dólar" class="dollar-icon">
+            <h2 class="dollar-title">Precio de dólar</h2>
+            <p id="dollarPrice" class="dollar-price">Cargando...</p>
+        </div>
+
+        <!-- Conversión -->
+        <div class="conversion-section">
+            <label for="pesosMexicanos">CANTIDAD DE PESOS MEXICANOS</label>
+            <input type="number" id="pesosMexicanos" placeholder="Escribe el monto en pesos">
+
+            <label for="totalDolares">TOTAL EN DÓLARES</label>
+            <input type="text" id="totalDolares" placeholder="0.00" readonly>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanzaApp - Finanzas Personales</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="app-logo">FINORA</h1>
+            <div class="menu-dropdown">
+                <button class="menu-icon">&#9776;</button>
+                <ul class="menu-list">
+                    <li><a href="menu.html">Regresar al menú</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Título -->
+        <h2 class="page-title">FINANZAS PERSONALES</h2>
+
+        <!-- Gráfico y Resumen -->
+        <div class="chart-resumen-container">
+            <div class="chart-container">
+                <canvas id="finanzasChart"></canvas>
+            </div>
+
+            <!-- Resumen -->
+            <div id="resumenContainer" class="resumen-container"></div>
+        </div>
+
+        <!-- Formulario -->
+        <form id="finanzasForm" class="finanzas-form">
+            <h3>Introduce tus datos financieros:</h3>
+
+            <label for="ingresos">INGRESOS:</label>
+            <input type="number" id="ingresos" placeholder="Total de ingresos" required>
+
+            <label for="egresos">EGRESOS:</label>
+            <input type="number" id="egresos" placeholder="Total de egresos" required>
+
+            <label for="ahorro">AHORRO:</label>
+            <input type="number" id="ahorro" placeholder="Monto ahorrado" required>
+
+            <label for="tipoGrafico">TIPO DE GRÁFICO:</label>
+            <select id="tipoGrafico" required>
+                <option value="bar">Barras</option>
+                <option value="pie">Pastel</option>
+            </select>
+
+            <button type="submit" class="submit-button">Calcular Balance</button>
+        </form>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>

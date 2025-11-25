@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanzaApp - Compra de Valores</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="app-logo">FINANZAAP</h1>
+            <div class="menu-dropdown">
+                <button class="menu-icon">&#9776;</button>
+                <ul class="menu-list">
+                    <li><a href="#">Regresar al menú</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Título -->
+        <h2 class="page-title">COMPRA DE VALORES</h2>
+
+        <!-- Gráfico y Resumen -->
+        <div class="chart-resumen-container">
+            <div class="chart-container">
+                <canvas id="valoresChart"></canvas>
+            </div>
+
+            <!-- Resumen -->
+            <div id="resumenContainer" class="resumen-container"></div>
+        </div>
+
+        <!-- Formulario -->
+        <form id="valoresForm" class="valores-form">
+            <h3>Introduce los datos de la inversión:</h3>
+
+            <label for="cantidadValores">CANTIDAD DE VALORES:</label>
+            <input type="number" id="cantidadValores" placeholder="Número de valores comprados" required>
+
+            <label for="precioPorValor">PRECIO POR VALOR:</label>
+            <input type="number" id="precioPorValor" placeholder="Precio unitario de cada valor" required>
+
+            <label for="crecimientoAnual">CRECIMIENTO ANUAL (%):</label>
+            <input type="number" id="crecimientoAnual" placeholder="Porcentaje de crecimiento anual" required>
+
+            <label for="aniosInversion">AÑOS DE INVERSIÓN:</label>
+            <input type="number" id="aniosInversion" placeholder="Duración en años" required>
+
+            <label for="tipoGrafico">TIPO DE GRÁFICO:</label>
+            <select id="tipoGrafico" required>
+                <option value="line">Línea</option>
+                <option value="bar">Barras</option>
+            </select>
+
+            <button type="submit" class="submit-button">Calcular Rendimiento</button>
+        </form>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>

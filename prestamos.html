@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanzaApp - Préstamos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="app-logo">FINORA</h1>
+            <div class="menu-dropdown">
+                <button class="menu-icon">&#9776;</button>
+                <ul class="menu-list">
+                    <li><a href="#">Regresar al menú</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Título -->
+        <h2 class="page-title">PRÉSTAMOS</h2>
+
+        <!-- Gráfico y Resumen -->
+        <div class="chart-resumen-container">
+            <div class="chart-container">
+                <canvas id="prestamosChart"></canvas>
+            </div>
+
+            <!-- Resumen -->
+            <div id="resumenContainer" class="resumen-container"></div>
+        </div>
+
+        <!-- Formulario -->
+        <form id="prestamosForm" class="prestamos-form">
+            <h3>Introduce los datos del préstamo:</h3>
+
+            <label for="montoPrestamo">MONTO DEL PRÉSTAMO:</label>
+            <input type="number" id="montoPrestamo" placeholder="Monto total del préstamo" required>
+
+            <label for="tasaInteres">TASA DE INTERÉS (%):</label>
+            <input type="number" id="tasaInteres" placeholder="Porcentaje de interés anual" required>
+
+            <label for="aniosPrestamo">AÑOS:</label>
+            <input type="number" id="aniosPrestamo" placeholder="Duración en años" required>
+
+            <label for="tipoGrafico">TIPO DE GRÁFICO:</label>
+            <select id="tipoGrafico" required>
+                <option value="bar">Barras</option>
+                <option value="line">Línea</option>
+            </select>
+
+            <button type="submit" class="submit-button">Calcular Préstamo</button>
+        </form>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
